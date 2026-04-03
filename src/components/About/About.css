@@ -1,0 +1,170 @@
+/* ============================================
+   About Component Styles
+   ============================================ */
+
+.about {
+  padding: var(--section-padding);
+  background: var(--white);
+}
+
+/* --- Mission / Vision Grid --- */
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.about__card {
+  padding: 40px 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(215, 191, 167, 0.3);
+  transition: all var(--transition-normal);
+}
+
+.about__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.about__card--mission {
+  background: linear-gradient(145deg, #faf3e8, #f5ead6);
+}
+
+.about__card--vision {
+  background: linear-gradient(145deg, #f5ead6, #efe0c8);
+}
+
+.about__card-icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.about__card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--brown-dark);
+  margin-bottom: 12px;
+}
+
+.about__card p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* --- Valores --- */
+.about__valores {
+  margin-bottom: 48px;
+}
+
+.about__valores-title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 36px;
+  color: var(--brown-dark);
+}
+
+.about__valores-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about__valor {
+  text-align: center;
+  padding: 36px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--cream);
+  border: 1px solid rgba(215, 191, 167, 0.25);
+  transition: all var(--transition-normal);
+}
+
+.about__valor:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.about__valor-icon {
+  display: block;
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+.about__valor h4 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--brown-dark);
+  margin-bottom: 10px;
+}
+
+.about__valor p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* --- Personality --- */
+.about__personality {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about__personality-content {
+  text-align: center;
+  padding: 40px 36px;
+  background: linear-gradient(135deg, rgba(91, 58, 43, 0.04), rgba(153, 90, 54, 0.06));
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(215, 191, 167, 0.2);
+}
+
+.about__personality-label {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--brown-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 16px;
+}
+
+.about__personality-content p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-style: italic;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about__card {
+    padding: 32px 24px;
+  }
+
+  .about__valores-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about__valor {
+    padding: 28px 20px;
+  }
+
+  .about__personality-content {
+    padding: 32px 24px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about__valores-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}

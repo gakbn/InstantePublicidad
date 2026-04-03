@@ -1,0 +1,110 @@
+import { useEffect, useRef } from 'react';
+import './About.css';
+
+function About() {
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    const elements = sectionRef.current?.querySelectorAll('.fade-in');
+    elements?.forEach((el) => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, []);
+
+  const valores = [
+    {
+      icon: '🤗',
+      title: 'Calidez',
+      description:
+        'Brindar un ambiente acogedor que haga sentir a cada persona como en casa.',
+    },
+    {
+      icon: '🍮',
+      title: 'Tradición',
+      description:
+        'Mantener el sabor y la esencia de los postres tradicionales que evocan recuerdos y emociones.',
+    },
+    {
+      icon: '⭐',
+      title: 'Calidad',
+      description:
+        'Utilizar ingredientes y procesos que garanticen sabor, frescura y buena presentación.',
+    },
+  ];
+
+  return (
+    <section className="about" id="about" ref={sectionRef}>
+      <div className="container">
+        <div className="section-header fade-in">
+          <h2>Nosotros</h2>
+          <p>
+            Creamos experiencias cálidas y memorables a través de postres
+            tradicionales
+          </p>
+        </div>
+
+        <div className="about__grid fade-in">
+          <div className="about__card about__card--mission">
+            <div className="about__card-icon">🎯</div>
+            <h3>Misión</h3>
+            <p>
+              Ofrecer postres tradicionales preparados con dedicación y calidad,
+              creando un espacio acogedor donde familias, parejas, estudiantes y
+              trabajadores puedan disfrutar un momento dulce, relajarse y
+              convertir cada bocado en un recuerdo especial.
+            </p>
+          </div>
+
+          <div className="about__card about__card--vision">
+            <div className="about__card-icon">🔭</div>
+            <h3>Visión</h3>
+            <p>
+              Ser un espacio reconocido por brindar experiencias cálidas y
+              memorables a través de postres tradicionales, convirtiéndonos en
+              el lugar favorito donde las personas pueden hacer una pausa en su
+              día y compartir momentos felices.
+            </p>
+          </div>
+        </div>
+
+        <div className="about__valores fade-in">
+          <h3 className="about__valores-title">Nuestros Valores</h3>
+          <div className="about__valores-grid">
+            {valores.map((valor) => (
+              <div className="about__valor" key={valor.title}>
+                <span className="about__valor-icon">{valor.icon}</span>
+                <h4>{valor.title}</h4>
+                <p>{valor.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="about__personality fade-in">
+          <div className="about__personality-content">
+            <span className="about__personality-label">Nuestra Personalidad</span>
+            <p>
+              La personalidad de nuestra marca se caracteriza por ser cálida,
+              cercana y alegre, buscando que las personas se sientan cómodas y
+              relajadas mientras disfrutan de sus postres. También manteniendo la
+              esencia basada en los postres clásicos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default About;
