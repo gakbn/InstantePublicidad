@@ -1,6 +1,10 @@
 import { useEffect, useRef } from 'react';
 import './About.css';
 
+import ambianceImg from '../../assets/about_ambiance.png';
+import makingImg from '../../assets/about_making.png';
+import ingredientsImg from '../../assets/about_ingredients.png';
+
 function About() {
   const sectionRef = useRef(null);
 
@@ -54,8 +58,9 @@ function About() {
           </p>
         </div>
 
-        <div className="about__grid fade-in">
-          <div className="about__card about__card--mission">
+        {/* Misión — Texto + Imagen */}
+        <div className="about__row fade-in">
+          <div className="about__row-text">
             <div className="about__card-icon">🎯</div>
             <h3>Misión</h3>
             <p>
@@ -65,8 +70,18 @@ function About() {
               convertir cada bocado en un recuerdo especial.
             </p>
           </div>
+          <div className="about__row-image">
+            <img
+              src={ambianceImg}
+              alt="Ambiente cálido de nuestra pastelería"
+              loading="lazy"
+            />
+          </div>
+        </div>
 
-          <div className="about__card about__card--vision">
+        {/* Visión — Imagen + Texto (invertido) */}
+        <div className="about__row about__row--reverse fade-in">
+          <div className="about__row-text">
             <div className="about__card-icon">🔭</div>
             <h3>Visión</h3>
             <p>
@@ -76,21 +91,41 @@ function About() {
               día y compartir momentos felices.
             </p>
           </div>
-        </div>
-
-        <div className="about__valores fade-in">
-          <h3 className="about__valores-title">Nuestros Valores</h3>
-          <div className="about__valores-grid">
-            {valores.map((valor) => (
-              <div className="about__valor" key={valor.title}>
-                <span className="about__valor-icon">{valor.icon}</span>
-                <h4>{valor.title}</h4>
-                <p>{valor.description}</p>
-              </div>
-            ))}
+          <div className="about__row-image">
+            <img
+              src={makingImg}
+              alt="Preparación artesanal de cheesecake"
+              loading="lazy"
+            />
           </div>
         </div>
 
+        {/* Valores con imagen de fondo */}
+        <div className="about__valores-section fade-in">
+          <div className="about__valores-image">
+            <img
+              src={ingredientsImg}
+              alt="Ingredientes de calidad"
+              loading="lazy"
+            />
+          </div>
+          <div className="about__valores-content">
+            <h3 className="about__valores-title">Nuestros Valores</h3>
+            <div className="about__valores-grid">
+              {valores.map((valor) => (
+                <div className="about__valor" key={valor.title}>
+                  <span className="about__valor-icon">{valor.icon}</span>
+                  <div>
+                    <h4>{valor.title}</h4>
+                    <p>{valor.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Personalidad */}
         <div className="about__personality fade-in">
           <div className="about__personality-content">
             <span className="about__personality-label">Nuestra Personalidad</span>

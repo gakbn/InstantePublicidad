@@ -51,7 +51,7 @@ function Footer() {
             <ul>
               <li>
                 <span className="footer__contact-icon">📍</span>
-                Tu ciudad, México
+                Tu ciudad, Córdoba, Ver
               </li>
               <li>
                 <a
