@@ -2,43 +2,43 @@ import { useEffect, useRef } from 'react';
 import ProductCard from './ProductCard';
 import './Products.css';
 
-import kinderImg from '../../assets/products/cheesecake_kinder.png';
-import lotusImg from '../../assets/products/cheesecake_lotus.png';
-import ferreroImg from '../../assets/products/cheesecake_ferrero.png';
-import frutosImg from '../../assets/products/cheesecake_frutos.png';
+import fresaImg from '../../assets/products/fresa.jpg';
+import tortugaImg from '../../assets/products/tortuga.jpg';
+import zarzamoraImg from '../../assets/products/zarzamora.jpg';
+import brownieImg from '../../assets/products/brownie.jpg';
 
 const products = [
   {
-    id: 'kinder-bueno',
-    name: 'Kinder Bueno',
+    id: 'Mermelada-fresa',
+    name: 'Mermelada de fresa',
     description:
-      'Base de galleta María, cheesecake frío con cobertura de chocolate y decoración de chantilly con Kinder Bueno.',
-    image: kinderImg,
-    prices: { Ch: 70, M: 400, G: 600 },
+      'Base de galleta María con mermelada de fresa y chantilly; tamaños M y G también llevan fresas.',
+    image: fresaImg,
+    prices: { Ch: 55, M: 335, G: 595 },
   },
   {
-    id: 'lotus',
-    name: 'Lotus',
+    id: 'Mermelada-zarzamora',
+    name: 'Mermelada de zarzamora',
     description:
-      'Base de galleta Lotus con crema Lotus y galletas.',
-    image: lotusImg,
-    prices: { Ch: 70, M: 435, G: 635 },
+      'Base de galletas Marías, cubierta de mermelada de zarzamora y terminado con crema chantilly.',
+    image: zarzamoraImg,
+    prices: { Ch: 55, M: 290, G: 550 },
   },
   {
-    id: 'ferrero',
-    name: 'Ferrero',
+    id: 'tortuga',
+    name: 'Tortuga',
     description:
-      'Base de galleta María con betún de queso crema, Ferrero y crema de avellanas.',
-    image: ferreroImg,
-    prices: { Ch: 70, M: 410, G: 615 },
+      'Base de galleta Oreo, decorado con dulce de leche, chocolate y chispas de chocolate.',
+    image: tortugaImg,
+    prices: { Ch: 60, M: 345, G: 595 },
   },
   {
-    id: 'frutos-rojos',
-    name: 'Frutos Rojos',
+    id: 'brownie',
+    name: 'Brownie',
     description:
-      'Base de galleta María con salsa de frutos rojos y chantilly; tamaños M y G incluyen frutos rojos.',
-    image: frutosImg,
-    prices: { Ch: 60, M: 355, G: 585 },
+      'Base de galleta María con crema de avellanas y trocitos de brownie.',
+    image: brownieImg,
+    prices: { Ch: 70, M: 425, G: 635 },
   },
 ];
 

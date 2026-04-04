@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react';
 import './About.css';
 
-import ambianceImg from '../../assets/about_ambiance.png';
-import makingImg from '../../assets/about_making.png';
-import ingredientsImg from '../../assets/about_ingredients.png';
+import ambianceImg from '../../assets/about_ambiance.jpg';
+import makingImg from '../../assets/about_making.jpg';
+import ingredientsImg from '../../assets/about_ingredients.jpg';
 
 function About() {
   const sectionRef = useRef(null);

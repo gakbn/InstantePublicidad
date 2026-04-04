@@ -6,11 +6,17 @@ import tortugaImg from '../../assets/products/cheesecake_tortuga.png';
 import oreoImg from '../../assets/products/cheesecake_oreo.png';
 import manzanaImg from '../../assets/products/cheesecake_manzana.png';
 
+import CupcakesImg from '../../assets/products/Cupcakes.jpg';
+import RoldecanelaImg from '../../assets/products/Roldecanela.jpg';
+import PanquenaranjaImg from '../../assets/products/Panquenaranja.jpg';
+import MostachonImg from '../../assets/products/Mostachon.jpg';
+
 const carouselItems = [
-  { id: 'zarzamora', name: 'Mermelada Zarzamora', image: zarzamoraImg },
-  { id: 'tortuga', name: 'Tortuga', image: tortugaImg },
-  { id: 'oreo', name: 'Oreo', image: oreoImg },
-  { id: 'manzana', name: 'Manzana', image: manzanaImg },
+
+  { id: 'Cupcakes', name: 'Cup Cakes', image: CupcakesImg },
+  { id: 'Roldecanela', name: 'Rol de canela', image: RoldecanelaImg },
+  { id: 'Panquenaranja', name: 'Panque de naranja', image: PanquenaranjaImg },
+  { id: 'Mostachon', name: 'Mostachon', image: MostachonImg },
 ];
 
 function Carousel() {
