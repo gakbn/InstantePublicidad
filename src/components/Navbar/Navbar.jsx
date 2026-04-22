@@ -1,5 +1,8 @@
 import { useState, useEffect } from 'react';
 import './Navbar.css';
+import logoImg from '../../assets/conejooscuro.png';
+import logoImg2 from '../../assets/chicaoscura.png';
+
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -46,7 +49,7 @@ function Navbar() {
           className="navbar__brand"
           onClick={(e) => handleNavClick(e, 'hero')}
         >
-          <span className="navbar__logo">🍰</span>
+          <img className="navbar__logo" src={logoImg} alt="Instante de Azúcar logo" />
           <span className="navbar__name">Instante de Azúcar</span>
         </a>
 

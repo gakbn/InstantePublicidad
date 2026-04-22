@@ -85,10 +85,10 @@ function About() {
             <div className="about__card-icon">🔭</div>
             <h3>Visión</h3>
             <p>
-              Ser un espacio reconocido por brindar experiencias cálidas y
-              memorables a través de postres tradicionales, convirtiéndonos en
-              el lugar favorito donde las personas pueden hacer una pausa en su
-              día y compartir momentos felices.
+              Para 2030 instante de azúcar es un espacio reconocido por
+              brindar experiencias cálidas y memorables a través de postres
+              tradicionales, siendo el lugar favorito donde las personas pueden
+              hacer una pausa en su día y compartir momentos felices.
             </p>
           </div>
           <div className="about__row-image">
